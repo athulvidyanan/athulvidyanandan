@@ -1,16 +1,59 @@
-# React + Vite
+# Athul Vidyanandan — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio website showcasing my background, technical skills, projects, experience, and contact information.
 
-Currently, two official plugins are available:
+**Live site:** https://athulvidyanan.github.io/Athul-Personal-Portfolio/  
+**GitHub:** https://github.com/athulvidyanan  
+**LinkedIn:** https://www.linkedin.com/in/athul-vidyanandan/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About
 
-## React Compiler
+I am a Computer Science undergraduate focused on data analytics, business intelligence, Python development, and applied machine learning. This website brings together selected academic and personal projects, technical skills, and experience.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Website sections
 
-## Expanding the ESLint configuration
+- **About:** Education and professional interests.
+- **Skills:** Programming, analytics, BI, and development tools.
+- **Projects:** Selected technical and data-focused projects.
+- **Experience:** Internship and practical experience.
+- **Contact:** Ways to connect.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech stack
+
+- React
+- Vite
+- Tailwind CSS
+- Framer Motion
+- Lucide React
+
+## Run locally
+
+Requirements: Node.js and npm.
+
+```bash
+git clone https://github.com/athulvidyanan/athulvidyanandan.git
+cd athulvidyanandan
+npm install
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+npm run preview
+```
+
+## Deployment
+
+The project is configured for GitHub Pages deployment:
+
+```bash
+npm run deploy
+```
+
+The deployment command builds the site and publishes the generated `dist` directory.
+
+---
+
+This repository contains the source code for my portfolio website. For project-specific implementation details, refer to the individual project repositories linked from my GitHub profile.
